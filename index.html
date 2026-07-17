@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minecraft Wiki - Mobs, Estructuras y Items</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-content">
+            <h1 class="logo">🎮 Minecraft Wiki</h1>
+            <nav class="nav">
+                <a href="#mobs" class="nav-link">Mobs</a>
+                <a href="#estructuras" class="nav-link">Estructuras</a>
+                <a href="#items" class="nav-link">Items</a>
+                <a href="#biomas" class="nav-link">Biomas</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <aside class="sidebar">
+            <div class="sidebar-section">
+                <h3>📋 Índice</h3>
+                <ul class="sidebar-list">
+                    <li><a href="#mobs">Mobs</a></li>
+                    <li><a href="#mobs-pasivos">Mobs Pasivos</a></li>
+                    <li><a href="#mobs-neutrales">Mobs Neutrales</a></li>
+                    <li><a href="#mobs-hostiles">Mobs Hostiles</a></li>
+                    <li><a href="#estructuras">Estructuras</a></li>
+                    <li><a href="#items">Items</a></li>
+                    <li><a href="#biomas">Biomas</a></li>
+                </ul>
+            </div>
+            <div class="sidebar-section">
+                <h3>🔍 Buscar</h3>
+                <input type="text" id="searchInput" placeholder="Buscar..." class="search-input">
+            </div>
+        </aside>
+
+        <div class="content-area">
+            <section id="mobs" class="section">
+                <h2 class="section-title">🐾 Mobs de Minecraft</h2>
+                <p class="section-intro">Los mobs son las criaturas vivientes que habitan en el mundo de Minecraft. Se dividen en tres categorías principales.</p>
+                
+                <div class="subsection">
+                    <h3 id="mobs-pasivos" class="subsection-title">Mobs Pasivos</h3>
+                    <div class="grid-container">
+                        <div class="card">
+                            <div class="card-icon"><img src="https://minecraft.wiki/images/Sheep.png" alt="Oveja" class="mob-image"></div>
+                            <h4>Oveja</h4>
+                            <p>Animal que produce lana. Se puede esquilar con tijeras. Aparece en biomas de pastizales.</p>
+                            <ul class="card-details">
+                                <li>Salud: 8 corazones</li>
+                                <li>Drop: Lana, Cordero crudo</li>
+                                <li>Domesticable: No</li>
+                            </ul>
+                        </div>
+                        <div class="card">
+                            <div class="card-icon"><img src="https://minecraft.wiki/images/Pig.png" alt="Cerdo" class="mob-image"></div>
+                            <h4>Cerdo</h4>
+                            <p>Animal común que puede ser montado con una silla. Aparece en biomas de pastizales.</p>
+                            <ul class="card-details">
+                                <li>Salud: 10 corazones</li>
+                                <li>Drop: Cerdo crudo</li>
+                                <li>Domesticable: Sí (con zanahoria)</li>
+                            </ul>
+                        </div>
+                        <div class="card">
+                            <div class="card-icon"><img src="https://minecraft.wiki/images/Chicken.png" alt="Gallina" class="mob-image"></div>
+                            <h4>Gallina</h4>
+                            <p>Pone huevos regularmente. Puede ser criada con semillas. Aparece en biomas de pastizales.</p>
+                            <ul class="card-details">
+                                <li>Salud: 4 corazones</li>
+                                <li>Drop: Pollo crudo, Pluma</li>
+                                <li>Domesticable: Sí (con semillas)</li>
+                            </ul>
+                        </div>
+                        <div class="card">
+                            <div class="card-icon"><img src="https://minecraft.wiki/images/Cow.png" alt="Vaca" class="mob-image"></div>
+                            <h4>Vaca</h4>
+                            <p>Produce leche y se puede esquilar para obtener cuero. Aparece en biomas de pastizales.</p>
+                            <ul class="card-details">
+                                <li>Salud: 10 corazones</li>
+                                <li>Drop: Ternera cruda, Cuero</li>
+                                <li>Domesticable: Sí (con trigo)</li>
+                            </ul>
+                        </div>
+                        <div class="card">
+                            <div class="card-icon"><img src="https://minecraft.wiki/images/Rabbit.png" alt="Conejo" class="mob-image"></div>
+                            <h4>Conejo</h4>
+                            <p>Animal pequeño y rápido. Aparece en varios biomas incluyendo bosques y desiertos.</p>
+                            <ul class="card-details">
+                                <li>Salud: 3 corazones</li>
+                                <li>Drop: Conejo crudo, Piel de conejo</li>
+                                <li>Domesticable: Sí (con zanahorias)</li>
+                            </ul>
+                        </div>
+                        <div class="card">
+                            <div class="card-icon"><img src="https://minecraft.wiki/images/Llama.png" alt="Llama" class="mob-image"></div>
+                            <h4>Llama</h4>
+                            <p>Animal de carga que puede transportar items. Aparece en biomas de montaña y sabana.</p>
+                            <ul class="card-details">
+                                <li>Salud: 15-30 corazones</li>
+                                <li>Drop: Llama cruda</li>
+                                <li>Domesticable: Sí</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="subsection">
+                    <h3 id="mobs-neutrales" class="subsection-title">Mobs Neutrales</h3>
+                    <div class="grid-container">
+                        <div class="card">
+                            <div class="card-icon"><img src="https://minecraft.wiki/images/Wolf.png" alt="Lobo" class="mob-image"></div>
+                            <h4>Lobo</h4>
+                            <p>Se vuelve hostil si lo atacas. Puede ser domesticado con huesos. Aparece en bosques y taigas.</p>
+                            <ul class="card-details">
+                                <li>Salud: 8 corazones</li>
+                                <li>Drop: Nada</li>
+                                <li>Domesticable: Sí (con huesos)</li>
+                            </ul>
+                        </div>
+                        <div class="card">
+                            <div class="card-icon"><img src="https://minecraft.wiki/images/Spider.png" alt="Araña" class="mob-image"></div>
+                            <h4>Araña</h4>
+                            <p>Neutral durante el día, hostil de noche. Puede escalar paredes. Aparece en cuevas oscuras.</p>
+                            <ul class="card-details">
+                                <li>Salud: 16 corazones</li>
+                                <li>Drop: Hilo, Araña ojo</li>
+                                <li>Domesticable: No</li>
+                            </ul>
+                        </div>
+                        <div class="card">
+                            <div class="card-icon"><img src="https://minecraft.wiki/images/Bee.png" alt="Abeja" class="mob-image"></div>
+                            <h4>Abeja</h4>
+                            <p>Produce miel y cera. Ataca si se molesta su colmena. Aparece en biomas con flores.</p>
+                            <ul class="card-details">
+                                <li>Salud: 10 corazones</li>
+                                <li>Drop: Nada</li>
+                                <li>Domesticable: No</li>
+                            </ul>
+                        </div>
+                        <div class="card">
+                            <div class="card-icon"><img src="https://minecraft.wiki/images/Polar_Bear.png" alt="Oso Polar" class="mob-image"></div>
+                            <h4>Oso Polar</h4>
+                            <p>Aparece en biomas de hielo. Neutral pero ataca si se le provoca o con sus crías.</p>
+                            <ul class="card-details">
+                                <li>Salud: 30 corazones</li>
+                                <li>Drop: Pescado crudo</li>
+                                <li>Domesticable: No</li>
+                            </ul>
+                        </div>
+                        <div class="card">
+                            <div class="card-icon"><img src="https://minecraft.wiki/images/Panda.png" alt="Panda" class="mob-image"></div>
+                            <h4>Panda</h4>
+                            <p>Aparece en biomas de bosques de bambú. Tiene diferentes personalidades.</p>
+                            <ul class="card-details">
+                                <li>Salud: 20 corazones</li>
+                                <li>Drop: Bambú</li>
+                                <li>Domesticable: No</li>
+                            </ul>
+                        </div>
+                        <div class="card">
+                            <div class="card-icon"><img src="https://minecraft.wiki/images/Fox.png" alt="Zorro" class="mob-image"></div>
+                            <h4>Zorro</h4>
+                            <p>Animal astuto que puede recoger items. Aparece en biomas de taiga.</p>
+                            <ul class="card-details">
+                                <li>Salud: 10 corazones</li>
+                                <li>Drop: Nada</li>
+                                <li>Domesticable: Sí (con bayas)</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="subsection">
+                    <h3 id="mobs-hostiles" class="subsection-title">Mobs Hostiles</h3>
+                    <div class="grid-container">
+                        <div class="card hostile">
+                            <div class="card-icon"><img src="https://minecraft.wiki/images/Zombie.png" alt="Zombie" class="mob-image"></div>
+                            <h4>Zombie</h4>
+                            <p>Enemigo clásico que aparece de noche y en cuevas oscuras. Quema bajo la luz del sol.</p>
+                            <ul class="card-details">
+                                <li>Salud: 20 corazones</li>
+                                <li>Drop: Carne podrida</li>
+                                <li>Peligro: Medio</li>
+                            </ul>
+                        </div>
+                        <div class="card hostile">
+                            <div class="card-icon"><img src="https://minecraft.wiki/images/Skeleton.png" alt="Esbirro" class="mob-image"></div>
+                            <h4>Esbirro</h4>
+                            <p>Dispara flechas a distancia. Aparece en fortalezas y mansiones del bosque.</p>
+                            <ul class="card-details">
+                                <li>Salud: 24 corazones</li>
+                                <li>Drop: Flechas, Huesos</li>
+                                <li>Peligro: Alto</li>
+                            </ul>
+                        </div>
+                        <div class="card hostile">
+                            <div class="card-icon"><img src="https://minecraft.wiki/images/Creeper.png" alt="Creeper" class="mob-image"></div>
+                            <h4>Creeper</h4>
+                            <p>Explota cuando está cerca del jugador. No hace sonido al caminar.</p>
+                            <ul class="card-details">
+                                <li>Salud: 20 corazones</li>
+                                <li>Drop: Pólvora</li>
+                                <li>Peligro: Muy Alto</li>
+                            </ul>
+                        </div>
+                        <div class="card hostile">
+                            <div class="card-icon"><img src="https://minecraft.wiki/images/Cave_Spider.png" alt="Araña de Cueva" class="mob-image"></div>
+                            <h4>Araña de Cueva</h4>
+                            <p>Versión venenosa de la araña. Aparece en minas abandonadas.</p>
+                            <ul class="card-details">
+                                <li>Salud: 12 corazones</li>
+                                <li>Drop: Hilo</li>
+                                <li>Peligro: Alto (veneno)</li>
+                            </ul>
+                        </div>
+                        <div class="card hostile">
+                            <div class="card-icon"><img src="https://minecraft.wiki/images/Ghast.png" alt="Fantasma" class="mob-image"></div>
+                            <h4>Fantasma</h4>
+                            <p>Puede volar y atravesar paredes. Dispara bolas de fuego. Aparece en el Nether.</p>
+                            <ul class="card-details">
+                                <li>Salud: 10 corazones</li>
+                                <li>Drop: Pólvora</li>
+                                <li>Peligro: Alto</li>
+                            </ul>
+                        </div>
+                        <div class="card hostile">
+                            <div class="card-icon"><img src="https://minecraft.wiki/images/Enderman.png" alt="Enderman" class="mob-image"></div>
+                            <h4>Enderman</h4>
+                            <p>Teletransporta bloques y al jugador. Ataca si lo miras a los ojos.</p>
+                            <ul class="card-details">
+                                <li>Salud: 40 corazones</li>
+                                <li>Drop: Perla de Ender</li>
+                                <li>Peligro: Alto</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="estructuras" class="section">
+                <h2 class="section-title">🏰 Estructuras de Minecraft</h2>
+                <p class="section-intro">Las estructuras son formaciones generadas automáticamente que contienen tesoros y desafíos.</p>
+                
+                <div class="grid-container">
+                    <div class="card structure">
+                        <div class="card-icon"><img src="https://minecraft.wiki/images/Village.png" alt="Pueblo" class="mob-image"></div>
+                        <h4>Pueblo</h4>
+                        <p>Contiene casas, granjas y aldeanos que comercian. Generado en biomas de pastizales y desiertos.</p>
+                        <ul class="card-details">
+                            <li>Biomas: Pastizal, Desierto, Sabana, Taiga</li>
+                            <li>Tesoros: Hierro, Oro, Comida</li>
+                            <li>Mobs: Aldeanos, Golems de hierro</li>
+                        </ul>
+                    </div>
+                    <div class="card structure">
+                        <div class="card-icon"><img src="https://minecraft.wiki/images/Mineshaft.png" alt="Mina Abandonada" class="mob-image"></div>
+                        <h4>Mina Abandonada</h4>
+                        <p>Sistema de túneles con vías de minecart. Contiene recursos y mobs hostiles.</p>
+                        <ul class="card-details">
+                            <li>Biomas: Subterráneo</li>
+                            <li>Tesoros: Carbón, Hierro, Oro, Diamantes</li>
+                            <li>Mobs: Zombies, Esqueletos, Arañas</li>
+                        </ul>
+                    </div>
+                    <div class="card structure">
+                        <div class="card-icon"><img src="https://minecraft.wiki/images/Stronghold.png" alt="Fortaleza" class="mob-image"></div>
+                        <h4>Fortaleza</h4>
+                        <p>Estructura subterránea con spawners y bibliotecas. Necesaria para encontrar el End.</p>
+                        <ul class="card-details">
+                            <li>Biomas: Subterráneo</li>
+                            <li>Tesoros: Ojos de Ender, Libros encantados</li>
+                            <li>Mobs: Esqueletos, Zombies, Arañas de cueva</li>
+                        </ul>
+                    </div>
+                    <div class="card structure">
+                        <div class="card-icon"><img src="https://minecraft.wiki/images/Desert_Pyramid.png" alt="Pirámide del Desierto" class="mob-image"></div>
+                        <h4>Pirámide del Desierto</h4>
+                        <p>Estructura de arena con trampa oculta y tesoro oculto.</p>
+                        <ul class="card-details">
+                            <li>Biomas: Desierto</li>
+                            <li>Tesoros: Oro, Diamantes, Huesos</li>
+                            <li>Mobs: Mumias</li>
+                        </ul>
+                    </div>
+                    <div class="card structure">
+                        <div class="card-icon"><img src="https://minecraft.wiki/images/Ocean_Ruins.png" alt="Ruinas Oceánicas" class="mob-image"></div>
+                        <h4>Ruinas Oceánicas</h4>
+                        <p>Estructuras submarinas con tesoros ocultos y guardianes.</p>
+                        <ul class="card-details">
+                            <li>Biomas: Océano</li>
+                            <li>Tesoros: Oro, Hierro, Esmeraldas</li>
+                            <li>Mobs: Guardianes, Guardianes ancianos</li>
+                        </ul>
+                    </div>
+                    <div class="card structure">
+                        <div class="card-icon"><img src="https://minecraft.wiki/images/Woodland_Mansion.png" alt="Mansión del Bosque" class="mob-image"></div>
+                        <h4>Mansión del Bosque</h4>
+                        <p>Gran estructura con muchas habitaciones y tesoros valiosos.</p>
+                        <ul class="card-details">
+                            <li>Biomas: Bosque oscuro</li>
+                            <li>Tesoros: Diamantes, Esmeraldas, Totems</li>
+                            <li>Mobs: Evocadores, Vindicadores</li>
+                        </ul>
+                    </div>
+                    <div class="card structure">
+                        <div class="card-icon"><img src="https://minecraft.wiki/images/Nether_Fortress.png" alt="Fortaleza del Nether" class="mob-image"></div>
+                        <h4>Fortaleza del Nether</h4>
+                        <p>Estructura en el Nether con blazes y wither skeletons.</p>
+                        <ul class="card-details">
+                            <li>Biomas: Nether</li>
+                            <li>Tesoros: Barras de blaze, Nether wart</li>
+                            <li>Mobs: Blazes, Wither skeletons</li>
+                        </ul>
+                    </div>
+                    <div class="card structure">
+                        <div class="card-icon"><img src="https://minecraft.wiki/images/End_City.png" alt="Ciudad del End" class="mob-image"></div>
+                        <h4>Ciudad del End</h4>
+                        <p>Estructura flotante en el End con shulkers y tesoros raros.</p>
+                        <ul class="card-details">
+                            <li>Biomas: The End</li>
+                            <li>Tesoros: Elytra, Shulker boxes</li>
+                            <li>Mobs: Shulkers, Enderman</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="items" class="section">
+                <h2 class="section-title">⚔️ Items de Minecraft</h2>
+                <p class="section-intro">Los items son objetos que puedes recoger, usar y crear para sobrevivir y progresar.</p>
+                
+                <div class="subsection">
+                    <h3 class="subsection-title">Herramientas</h3>
+                    <div class="grid-container">
+                        <div class="card item">
+                            <div class="card-icon"><img src="https://minecraft.wiki/images/Diamond_Pickaxe.png" alt="Pico" class="mob-image"></div>
+                            <h4>Pico</h4>
+                            <p>Esencial para minar bloques duros como piedra, minerales y obsidiana.</p>
+                            <ul class="card-details">
+                                <li>Materiales: Madera, Piedra, Hierro, Diamante, Netherite</li>
+                                <li>Durabilidad: 59-2031 usos</li>
+                                <li>Velocidad: Variable según material</li>
+                            </ul>
+                        </div>
+                        <div class="card item">
+                            <div class="card-icon"><img src="https://minecraft.wiki/images/Diamond_Axe.png" alt="Hacha" class="mob-image"></div>
+                            <h4>Hacha</h4>
+                            <p>Herramienta para talar árboles rápidamente. También sirve como arma.</p>
+                            <ul class="card-details">
+                                <li>Materiales: Madera, Piedra, Hierro, Diamante, Netherite</li>
+                                <li>Durabilidad: 59-2031 usos</li>
+                                <li>Daño: 4-10 corazones</li>
+                            </ul>
+                        </div>
+                        <div class="card item">
+                            <div class="card-icon"><img src="https://minecraft.wiki/images/Diamond_Shovel.png" alt="Pala" class="mob-image"></div>
+                            <h4>Pala</h4>
+                            <p>Excava tierra, arena, grava y otros bloques blandos rápidamente.</p>
+                            <ul class="card-details">
+                                <li>Materiales: Madera, Piedra, Hierro, Diamante, Netherite</li>
+                                <li>Durabilidad: 59-2031 usos</li>
+                                <li>Bloques: Tierra, Arena, Grava</li>
+                            </ul>
+                        </div>
+                        <div class="card item">
+                            <div class="card-icon"><img src="https://minecraft.wiki/images/Diamond_Sword.png" alt="Espada" class="mob-image"></div>
+                            <h4>Espada</h4>
+                            <p>Arma principal para combatir mobs hostiles. Daño variable según material.</p>
+                            <ul class="card-details">
+                                <li>Materiales: Madera, Piedra, Hierro, Diamante, Netherite</li>
+                                <li>Durabilidad: 59-2031 usos</li>
+                                <li>Daño: 4-10 corazones</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="subsection">
+                    <h3 class="subsection-title">Armaduras</h3>
+                    <div class="grid-container">
+                        <div class="card item">
+                            <div class="card-icon"><img src="https://minecraft.wiki/images/Diamond_Helmet.png" alt="Casco" class="mob-image"></div>
+                            <h4>Casco</h4>
+                            <p>Protege la cabeza del daño. Parte esencial de la armadura.</p>
+                            <ul class="card-details">
+                                <li>Materiales: Cuero, Hierro, Diamante, Netherite</li>
+                                <li>Protección: 1-3 corazones</li>
+                                <li>Durabilidad: 55-407 usos</li>
+                            </ul>
+                        </div>
+                        <div class="card item">
+                            <div class="card-icon"><img src="https://minecraft.wiki/images/Diamond_Chestplate.png" alt="Pechera" class="mob-image"></div>
+                            <h4>Pechera</h4>
+                            <p>Protege el torso. Proporciona la mayor protección de la armadura.</p>
+                            <ul class="card-details">
+                                <li>Materiales: Cuero, Hierro, Diamante, Netherite</li>
+                                <li>Protección: 4-8 corazones</li>
+                                <li>Durabilidad: 80-596 usos</li>
+                            </ul>
+                        </div>
+                        <div class="card item">
+                            <div class="card-icon"><img src="https://minecraft.wiki/images/Diamond_Leggings.png" alt="Grebas" class="mob-image"></div>
+                            <h4>Grebas</h4>
+                            <p>Protegen las piernas del daño.</p>
+                            <ul class="card-details">
+                                <li>Materiales: Cuero, Hierro, Diamante, Netherite</li>
+                                <li>Protección: 2-5 corazones</li>
+                                <li>Durabilidad: 75-555 usos</li>
+                            </ul>
+                        </div>
+                        <div class="card item">
+                            <div class="card-icon"><img src="https://minecraft.wiki/images/Diamond_Boots.png" alt="Botas" class="mob-image"></div>
+                            <h4>Botas</h4>
+                            <p>Protegen los pies. Permiten caminar sobre magma con netherite.</p>
+                            <ul class="card-details">
+                                <li>Materiales: Cuero, Hierro, Diamante, Netherite</li>
+                                <li>Protección: 1-3 corazones</li>
+                                <li>Durabilidad: 65-485 usos</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="subsection">
+                    <h3 class="subsection-title">Items Especiales</h3>
+                    <div class="grid-container">
+                        <div class="card item legendary">
+                            <div class="card-icon">🪽</div>
+                            <h4>Elytra</h4>
+                            <p>Alas que permiten volar. Se obtienen en la Ciudad del End.</p>
+                            <ul class="card-details">
+                                <li>Ubicación: Ciudad del End</li>
+                                <li>Uso: Vuelo con fuegos artificiales</li>
+                                <li>Durabilidad: 432 usos</li>
+                            </ul>
+                        </div>
+                        <div class="card item legendary">
+                            <div class="card-icon">🏆</div>
+                            <h4>Totem de Inmortalidad</h4>
+                            <p>Te salva de la muerte una vez. Se obtiene de Evocadores.</p>
+                            <ul class="card-details">
+                                <li>Ubicación: Mansión del Bosque</li>
+                                <li>Efecto: Absorción, Regeneración</li>
+                                <li>Uso: Único por totem</li>
+                            </ul>
+                        </div>
+                        <div class="card item legendary">
+                            <div class="card-icon">💎</div>
+                            <h4>Diamante</h4>
+                            <p>Mineral valioso usado para crear herramientas y armaduras poderosas.</p>
+                            <ul class="card-details">
+                                <li>Ubicación: Minas abandonadas, Cuevas</li>
+                                <li>Profundidad: Y -59 a 16</li>
+                                <li>Usos: Herramientas, Armadura, Mesa de encantamientos</li>
+                            </ul>
+                        </div>
+                        <div class="card item legendary">
+                            <div class="card-icon">🟫</div>
+                            <h4>Netherite</h4>
+                            <p>Material más fuerte y duradero. Se obtiene en el Nether.</p>
+                            <ul class="card-details">
+                                <li>Ubicación: Nether (Debris antiguo)</li>
+                                <li>Crafting: Diamante + Netherite scrap</li>
+                                <li>Propiedades: Resistente al fuego/lava</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="biomas" class="section">
+                <h2 class="section-title">🌍 Biomas de Minecraft</h2>
+                <p class="section-intro">Los biomas son regiones con características únicas de terreno, vegetación y mobs.</p>
+                
+                <div class="grid-container">
+                    <div class="card biome">
+                        <div class="card-icon">🌾</div>
+                        <h4>Pastizal (Plains)</h4>
+                        <p>Bioma común con hierba verde y árboles dispersos. Ideal para construir.</p>
+                        <ul class="card-details">
+                            <li>Mobs: Vacas, Cerdos, Gallinas</li>
+                            <li>Recursos: Hierba, Tierra, Árboles</li>
+                            <li>Estructuras: Pueblos</li>
+                        </ul>
+                    </div>
+                    <div class="card biome">
+                        <div class="card-icon">🌲</div>
+                        <h4>Bosque (Forest)</h4>
+                        <p>Bioma con muchos árboles de roble y abedul. Bueno para madera.</p>
+                        <ul class="card-details">
+                            <li>Mobs: Lobos, Flores</li>
+                            <li>Recursos: Madera de roble y abedul</li>
+                            <li>Estructuras: Mansiones del bosque</li>
+                        </ul>
+                    </div>
+                    <div class="card biome">
+                        <div class="card-icon">🏜️</div>
+                        <h4>Desierto</h4>
+                        <p>Bioma seco con arena y cactus. Sin agua ni vegetación abundante.</p>
+                        <ul class="card-details">
+                            <li>Mobs: Mumias, Conejos</li>
+                            <li>Recursos: Arena, Cactus, Arcilla</li>
+                            <li>Estructuras: Pueblos del desierto, Pirámides</li>
+                        </ul>
+                    </div>
+                    <div class="card biome">
+                        <div class="card-icon">❄️</div>
+                        <h4>Tundra Nevada</h4>
+                        <p>Bioma frío con nieve y hielo. Agua se congela.</p>
+                        <ul class="card-details">
+                            <li>Mobs: Osos polares, Zorros árticos</li>
+                            <li>Recursos: Nieve, Hielo, Piedra</li>
+                            <li>Estructuras: Igloos</li>
+                        </ul>
+                    </div>
+                    <div class="card biome">
+                        <div class="card-icon">🌊</div>
+                        <h4>Océano</h4>
+                        <p>Bioma acuático con coral, kelp y tesoros submarinos.</p>
+                        <ul class="card-details">
+                            <li>Mobs: Delfines, Tortugas, Guardianes</li>
+                            <li>Recursos: Coral, Kelp, Prismarina</li>
+                            <li>Estructuras: Ruinas oceánicas, Monumentos oceánicos</li>
+                        </ul>
+                    </div>
+                    <div class="card biome">
+                        <div class="card-icon">🌋</div>
+                        <h4>Nether</h4>
+                        <p>Dimensión infernal con lava, netherrack y mobs peligrosos.</p>
+                        <ul class="card-details">
+                            <li>Mobs: Piglins, Ghasts, Blazes</li>
+                            <li>Recursos: Netherrack, Nether quartz, Glowstone</li>
+                            <li>Estructuras: Fortalezas del Nether, Bastiones</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>🎮 Minecraft Wiki - Guía completa de mobs, estructuras e items</p>
+            <p>Creado con ❤️ para la comunidad de Minecraft</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
